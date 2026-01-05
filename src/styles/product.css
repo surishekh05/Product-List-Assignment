@@ -1,0 +1,87 @@
+/* ---------- TABLE VIEW ---------- */
+
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: var(--primary);
+  color: white;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* ---------- CARD VIEW ---------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+   width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+
+.card p {
+  margin-bottom: 6px;
+  color: var(--secondary);
+}
+
+/* ---------- PAGINATION ---------- */
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 8px;
+  width: 100%;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  background-color: #cbd5e1; /* darker gray */
+  color: var(--primary);
+  border: 1px solid #94a3b8;
+  font-weight: 500;
+}
+
+.pagination button.active {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.pagination button:hover {
+  background-color: #94a3b8; /* even darker on hover */
+}
